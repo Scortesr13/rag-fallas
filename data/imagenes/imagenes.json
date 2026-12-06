@@ -1,0 +1,730 @@
+[
+  {
+    "codigo": "IMG-001",
+    "ruta_archivo": "data/imagenes/img_001_por-01.png",
+    "descripcion": "Ventilador y disipador de portátil cubiertos de polvo",
+    "etiquetas": [
+      "polvo",
+      "ventilador",
+      "temperatura",
+      "ventilador"
+    ],
+    "tipo_equipo": "portatil",
+    "categoria": "sobrecalentamiento",
+    "doc_codigo": "CASO-0001",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-002",
+    "ruta_archivo": "data/imagenes/img_002_por-01.png",
+    "descripcion": "Ventilador obstruido por polvo visto desde la tapa inferior del portátil",
+    "etiquetas": [
+      "polvo",
+      "disipador",
+      "temperatura",
+      "ventilador"
+    ],
+    "tipo_equipo": "portatil",
+    "categoria": "sobrecalentamiento",
+    "doc_codigo": "CASO-0002",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-003",
+    "ruta_archivo": "data/imagenes/img_003_por-01.png",
+    "descripcion": "Pantalla de arranque con el mensaje CPU Fan Error",
+    "etiquetas": [
+      "CPU Fan Error",
+      "BIOS",
+      "temperatura",
+      "ventilador"
+    ],
+    "tipo_equipo": "portatil",
+    "categoria": "sobrecalentamiento",
+    "doc_codigo": "CASO-0003",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-004",
+    "ruta_archivo": "data/imagenes/img_004_por-02.png",
+    "descripcion": "Aviso de batería 'Conectado, no se está cargando' en el portátil",
+    "etiquetas": [
+      "batería",
+      "carga",
+      "batería",
+      "cargador"
+    ],
+    "tipo_equipo": "portatil",
+    "categoria": "energia",
+    "doc_codigo": "CASO-0004",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-005",
+    "ruta_archivo": "data/imagenes/img_005_por-02.png",
+    "descripcion": "Indicador de batería que no sube de porcentaje con el cargador conectado",
+    "etiquetas": [
+      "batería",
+      "batería",
+      "cargador"
+    ],
+    "tipo_equipo": "portatil",
+    "categoria": "energia",
+    "doc_codigo": "CASO-0005",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-006",
+    "ruta_archivo": "data/imagenes/img_006_por-03.png",
+    "descripcion": "Portátil encendido con LED verde y pantalla completamente negra",
+    "etiquetas": [
+      "pantalla negra",
+      "pantalla",
+      "imagen"
+    ],
+    "tipo_equipo": "portatil",
+    "categoria": "pantalla",
+    "doc_codigo": "CASO-0007",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-007",
+    "ruta_archivo": "data/imagenes/img_007_por-03.png",
+    "descripcion": "Pantalla de portátil sin imagen aunque el equipo está encendido",
+    "etiquetas": [
+      "sin imagen",
+      "pantalla",
+      "imagen"
+    ],
+    "tipo_equipo": "portatil",
+    "categoria": "pantalla",
+    "doc_codigo": "CASO-0008",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-008",
+    "ruta_archivo": "data/imagenes/img_008_por-04.png",
+    "descripcion": "Teclado de portátil con derrame de café sobre las teclas",
+    "etiquetas": [
+      "derrame",
+      "teclado",
+      "teclado",
+      "derrame"
+    ],
+    "tipo_equipo": "portatil",
+    "categoria": "perifericos",
+    "doc_codigo": "CASO-0010",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-009",
+    "ruta_archivo": "data/imagenes/img_009_por-05.png",
+    "descripcion": "Mensaje de arranque S.M.A.R.T. Status Bad del disco duro",
+    "etiquetas": [
+      "SMART",
+      "disco",
+      "disco",
+      "SMART"
+    ],
+    "tipo_equipo": "portatil",
+    "categoria": "almacenamiento",
+    "doc_codigo": "CASO-0013",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-010",
+    "ruta_archivo": "data/imagenes/img_010_por-05.png",
+    "descripcion": "Error 301 de disco duro en la pantalla de arranque",
+    "etiquetas": [
+      "disco",
+      "error 301",
+      "disco",
+      "SMART"
+    ],
+    "tipo_equipo": "portatil",
+    "categoria": "almacenamiento",
+    "doc_codigo": "CASO-0014",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-011",
+    "ruta_archivo": "data/imagenes/img_011_pc-02.png",
+    "descripcion": "Pantalla de error de memoria tras pitidos de arranque",
+    "etiquetas": [
+      "memoria",
+      "pitidos",
+      "pitidos",
+      "memoria RAM"
+    ],
+    "tipo_equipo": "pc_escritorio",
+    "categoria": "memoria",
+    "doc_codigo": "CASO-0019",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-012",
+    "ruta_archivo": "data/imagenes/img_012_pc-03.png",
+    "descripcion": "Pantallazo azul con código MEMORY_MANAGEMENT",
+    "etiquetas": [
+      "pantallazo azul",
+      "BSOD",
+      "pantallazo azul",
+      "BSOD"
+    ],
+    "tipo_equipo": "pc_escritorio",
+    "categoria": "sistema_operativo",
+    "doc_codigo": "CASO-0022",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-013",
+    "ruta_archivo": "data/imagenes/img_013_pc-03.png",
+    "descripcion": "Pantallazo azul con código IRQL_NOT_LESS_OR_EQUAL",
+    "etiquetas": [
+      "pantallazo azul",
+      "BSOD",
+      "pantallazo azul",
+      "BSOD"
+    ],
+    "tipo_equipo": "pc_escritorio",
+    "categoria": "sistema_operativo",
+    "doc_codigo": "CASO-0023",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-014",
+    "ruta_archivo": "data/imagenes/img_014_pc-03.png",
+    "descripcion": "Pantalla azul de Windows reiniciando por error de memoria",
+    "etiquetas": [
+      "pantallazo azul",
+      "pantallazo azul",
+      "BSOD"
+    ],
+    "tipo_equipo": "pc_escritorio",
+    "categoria": "sistema_operativo",
+    "doc_codigo": "CASO-0024",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-015",
+    "ruta_archivo": "data/imagenes/img_015_pc-04.png",
+    "descripcion": "Mensaje Reboot and Select proper Boot device",
+    "etiquetas": [
+      "arranque",
+      "boot",
+      "arranque",
+      "boot"
+    ],
+    "tipo_equipo": "pc_escritorio",
+    "categoria": "arranque",
+    "doc_codigo": "CASO-0025",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-016",
+    "ruta_archivo": "data/imagenes/img_016_pc-04.png",
+    "descripcion": "Mensaje No bootable device en pantalla negra",
+    "etiquetas": [
+      "arranque",
+      "arranque",
+      "boot"
+    ],
+    "tipo_equipo": "pc_escritorio",
+    "categoria": "arranque",
+    "doc_codigo": "CASO-0026",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-017",
+    "ruta_archivo": "data/imagenes/img_017_pc-05.png",
+    "descripcion": "Artefactos de colores y rayas verdes por falla de la tarjeta gráfica",
+    "etiquetas": [
+      "artefactos",
+      "GPU",
+      "tarjeta gráfica",
+      "artefactos"
+    ],
+    "tipo_equipo": "pc_escritorio",
+    "categoria": "graficos",
+    "doc_codigo": "CASO-0028",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-018",
+    "ruta_archivo": "data/imagenes/img_018_pc-05.png",
+    "descripcion": "Imagen con bloques de colores por sobrecalentamiento de la GPU",
+    "etiquetas": [
+      "artefactos",
+      "tarjeta gráfica",
+      "artefactos"
+    ],
+    "tipo_equipo": "pc_escritorio",
+    "categoria": "graficos",
+    "doc_codigo": "CASO-0029",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-019",
+    "ruta_archivo": "data/imagenes/img_019_imp-01.png",
+    "descripcion": "Panel de impresora con error de atasco de papel E-02",
+    "etiquetas": [
+      "atasco",
+      "papel",
+      "atasco",
+      "papel"
+    ],
+    "tipo_equipo": "impresora",
+    "categoria": "atasco",
+    "doc_codigo": "CASO-0031",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-020",
+    "ruta_archivo": "data/imagenes/img_020_imp-01.png",
+    "descripcion": "Panel de impresora láser con atasco en la bandeja",
+    "etiquetas": [
+      "atasco",
+      "atasco",
+      "papel"
+    ],
+    "tipo_equipo": "impresora",
+    "categoria": "atasco",
+    "doc_codigo": "CASO-0032",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-021",
+    "ruta_archivo": "data/imagenes/img_021_imp-02.png",
+    "descripcion": "Hoja impresa con rayas horizontales blancas por cabezal obstruido",
+    "etiquetas": [
+      "rayas",
+      "cabezal",
+      "rayas",
+      "cabezal"
+    ],
+    "tipo_equipo": "impresora",
+    "categoria": "calidad_impresion",
+    "doc_codigo": "CASO-0034",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-022",
+    "ruta_archivo": "data/imagenes/img_022_imp-02.png",
+    "descripcion": "Patrón de inyectores sin el color amarillo",
+    "etiquetas": [
+      "inyectores",
+      "color",
+      "rayas",
+      "cabezal"
+    ],
+    "tipo_equipo": "impresora",
+    "categoria": "calidad_impresion",
+    "doc_codigo": "CASO-0035",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-023",
+    "ruta_archivo": "data/imagenes/img_023_imp-02.png",
+    "descripcion": "Impresión con franjas y colores faltantes",
+    "etiquetas": [
+      "franjas",
+      "rayas",
+      "cabezal"
+    ],
+    "tipo_equipo": "impresora",
+    "categoria": "calidad_impresion",
+    "doc_codigo": "CASO-0036",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-024",
+    "ruta_archivo": "data/imagenes/img_024_imp-03.png",
+    "descripcion": "Impresora con error de conexión Wi-Fi E-11 y luz Wi-Fi parpadeando",
+    "etiquetas": [
+      "wifi",
+      "conexión",
+      "wifi",
+      "red"
+    ],
+    "tipo_equipo": "impresora",
+    "categoria": "conectividad",
+    "doc_codigo": "CASO-0037",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-025",
+    "ruta_archivo": "data/imagenes/img_025_imp-04.png",
+    "descripcion": "Mensaje de almohadillas de tinta al final de su vida útil",
+    "etiquetas": [
+      "almohadillas",
+      "almohadillas",
+      "tinta residual"
+    ],
+    "tipo_equipo": "impresora",
+    "categoria": "mantenimiento",
+    "doc_codigo": "CASO-0040",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-026",
+    "ruta_archivo": "data/imagenes/img_026_imp-04.png",
+    "descripcion": "Luces de papel y tinta parpadeando alternadamente por almohadillas llenas",
+    "etiquetas": [
+      "almohadillas",
+      "luces",
+      "almohadillas",
+      "tinta residual"
+    ],
+    "tipo_equipo": "impresora",
+    "categoria": "mantenimiento",
+    "doc_codigo": "CASO-0041",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-027",
+    "ruta_archivo": "data/imagenes/img_027_imp-05.png",
+    "descripcion": "Hoja con tóner corrido que se borra al tocarla",
+    "etiquetas": [
+      "tóner",
+      "fusor",
+      "fusor",
+      "tóner"
+    ],
+    "tipo_equipo": "impresora",
+    "categoria": "fusor",
+    "doc_codigo": "CASO-0043",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-028",
+    "ruta_archivo": "data/imagenes/img_028_imp-05.png",
+    "descripcion": "Panel de impresora láser con error 50.1 del fusor",
+    "etiquetas": [
+      "fusor",
+      "fusor",
+      "tóner"
+    ],
+    "tipo_equipo": "impresora",
+    "categoria": "fusor",
+    "doc_codigo": "CASO-0044",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-029",
+    "ruta_archivo": "data/imagenes/img_029_rtr-01.png",
+    "descripcion": "ONT con la luz LOS en rojo por pérdida de señal de fibra",
+    "etiquetas": [
+      "LOS",
+      "fibra",
+      "internet",
+      "WAN"
+    ],
+    "tipo_equipo": "router",
+    "categoria": "conectividad",
+    "doc_codigo": "CASO-0046",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-030",
+    "ruta_archivo": "data/imagenes/img_030_rtr-01.png",
+    "descripcion": "Router con la luz WAN/Internet en rojo",
+    "etiquetas": [
+      "WAN",
+      "internet",
+      "internet",
+      "WAN"
+    ],
+    "tipo_equipo": "router",
+    "categoria": "conectividad",
+    "doc_codigo": "CASO-0047",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-031",
+    "ruta_archivo": "data/imagenes/img_031_rtr-01.png",
+    "descripcion": "Router con indicador de internet en naranja sin navegación",
+    "etiquetas": [
+      "internet",
+      "internet",
+      "WAN"
+    ],
+    "tipo_equipo": "router",
+    "categoria": "conectividad",
+    "doc_codigo": "CASO-0048",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-032",
+    "ruta_archivo": "data/imagenes/img_032_rtr-02.png",
+    "descripcion": "Análisis de canales Wi-Fi con el canal 6 saturado",
+    "etiquetas": [
+      "canal",
+      "interferencia",
+      "wifi",
+      "lentitud"
+    ],
+    "tipo_equipo": "router",
+    "categoria": "rendimiento_wifi",
+    "doc_codigo": "CASO-0049",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-033",
+    "ruta_archivo": "data/imagenes/img_033_rtr-03.png",
+    "descripcion": "Salida de ipconfig con dirección 169.254 por falla de DHCP",
+    "etiquetas": [
+      "DHCP",
+      "169.254",
+      "DHCP",
+      "IP"
+    ],
+    "tipo_equipo": "router",
+    "categoria": "configuracion_red",
+    "doc_codigo": "CASO-0052",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-034",
+    "ruta_archivo": "data/imagenes/img_034_rtr-03.png",
+    "descripcion": "Error al renovar la IP: no se pudo contactar con el servidor DHCP",
+    "etiquetas": [
+      "DHCP",
+      "DHCP",
+      "IP"
+    ],
+    "tipo_equipo": "router",
+    "categoria": "configuracion_red",
+    "doc_codigo": "CASO-0053",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-035",
+    "ruta_archivo": "data/imagenes/img_035_rtr-04.png",
+    "descripcion": "Router reiniciándose con solo la luz de power encendida",
+    "etiquetas": [
+      "reinicio",
+      "reinicio",
+      "adaptador"
+    ],
+    "tipo_equipo": "router",
+    "categoria": "energia",
+    "doc_codigo": "CASO-0055",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-036",
+    "ruta_archivo": "data/imagenes/img_036_rtr-05.png",
+    "descripcion": "Router con todas las luces parpadeando tras firmware fallido",
+    "etiquetas": [
+      "firmware",
+      "firmware",
+      "actualización"
+    ],
+    "tipo_equipo": "router",
+    "categoria": "firmware",
+    "doc_codigo": "CASO-0058",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-037",
+    "ruta_archivo": "data/imagenes/img_037_mon-01.png",
+    "descripcion": "Monitor mostrando el mensaje Sin señal",
+    "etiquetas": [
+      "sin señal",
+      "sin señal",
+      "entrada"
+    ],
+    "tipo_equipo": "monitor",
+    "categoria": "conexion_video",
+    "doc_codigo": "CASO-0061",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-038",
+    "ruta_archivo": "data/imagenes/img_038_mon-01.png",
+    "descripcion": "Monitor con aviso No Signal y revisión de cable",
+    "etiquetas": [
+      "no signal",
+      "cable",
+      "sin señal",
+      "entrada"
+    ],
+    "tipo_equipo": "monitor",
+    "categoria": "conexion_video",
+    "doc_codigo": "CASO-0062",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-039",
+    "ruta_archivo": "data/imagenes/img_039_mon-01.png",
+    "descripcion": "Pantalla negra del monitor con mensaje de entrada sin señal",
+    "etiquetas": [
+      "entrada",
+      "sin señal",
+      "entrada"
+    ],
+    "tipo_equipo": "monitor",
+    "categoria": "conexion_video",
+    "doc_codigo": "CASO-0063",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-040",
+    "ruta_archivo": "data/imagenes/img_040_mon-02.png",
+    "descripcion": "Imagen de monitor con franjas por parpadeo",
+    "etiquetas": [
+      "parpadeo",
+      "parpadeo",
+      "frecuencia"
+    ],
+    "tipo_equipo": "monitor",
+    "categoria": "pantalla",
+    "doc_codigo": "CASO-0064",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-041",
+    "ruta_archivo": "data/imagenes/img_041_mon-03.png",
+    "descripcion": "Monitor con líneas verticales de colores fijas",
+    "etiquetas": [
+      "líneas verticales",
+      "líneas",
+      "píxeles muertos"
+    ],
+    "tipo_equipo": "monitor",
+    "categoria": "panel",
+    "doc_codigo": "CASO-0067",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-042",
+    "ruta_archivo": "data/imagenes/img_042_mon-03.png",
+    "descripcion": "Pantalla blanca con píxeles muertos visibles",
+    "etiquetas": [
+      "píxeles muertos",
+      "líneas",
+      "píxeles muertos"
+    ],
+    "tipo_equipo": "monitor",
+    "categoria": "panel",
+    "doc_codigo": "CASO-0068",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-043",
+    "ruta_archivo": "data/imagenes/img_043_mon-04.png",
+    "descripcion": "Texto borroso en monitor por resolución incorrecta",
+    "etiquetas": [
+      "borroso",
+      "resolución",
+      "resolución",
+      "borroso"
+    ],
+    "tipo_equipo": "monitor",
+    "categoria": "configuracion",
+    "doc_codigo": "CASO-0070",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-044",
+    "ruta_archivo": "data/imagenes/img_044_mon-05.png",
+    "descripcion": "Monitor apagado con LED ámbar encendido",
+    "etiquetas": [
+      "LED ámbar",
+      "no enciende",
+      "LED"
+    ],
+    "tipo_equipo": "monitor",
+    "categoria": "energia",
+    "doc_codigo": "CASO-0073",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-045",
+    "ruta_archivo": "data/imagenes/img_045_pry-01.png",
+    "descripcion": "Proyector con indicador de lámpara en rojo",
+    "etiquetas": [
+      "lámpara",
+      "lámpara",
+      "brillo"
+    ],
+    "tipo_equipo": "proyector",
+    "categoria": "lampara",
+    "doc_codigo": "CASO-0076",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-046",
+    "ruta_archivo": "data/imagenes/img_046_pry-01.png",
+    "descripcion": "Proyector con aviso de lámpara y brillo bajo",
+    "etiquetas": [
+      "lámpara",
+      "brillo",
+      "lámpara",
+      "brillo"
+    ],
+    "tipo_equipo": "proyector",
+    "categoria": "lampara",
+    "doc_codigo": "CASO-0077",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-047",
+    "ruta_archivo": "data/imagenes/img_047_pry-02.png",
+    "descripcion": "Proyector con indicador de temperatura parpadeando",
+    "etiquetas": [
+      "temperatura",
+      "temperatura",
+      "filtro"
+    ],
+    "tipo_equipo": "proyector",
+    "categoria": "sobrecalentamiento",
+    "doc_codigo": "CASO-0079",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-048",
+    "ruta_archivo": "data/imagenes/img_048_pry-02.png",
+    "descripcion": "Filtro de aire de proyector saturado de polvo",
+    "etiquetas": [
+      "filtro",
+      "polvo",
+      "temperatura",
+      "filtro"
+    ],
+    "tipo_equipo": "proyector",
+    "categoria": "sobrecalentamiento",
+    "doc_codigo": "CASO-0080",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-049",
+    "ruta_archivo": "data/imagenes/img_049_pry-03.png",
+    "descripcion": "Imagen proyectada con deformación trapezoidal",
+    "etiquetas": [
+      "trapezoidal",
+      "keystone",
+      "trapezoidal",
+      "keystone"
+    ],
+    "tipo_equipo": "proyector",
+    "categoria": "configuracion",
+    "doc_codigo": "CASO-0082",
+    "origen": "sintetica"
+  },
+  {
+    "codigo": "IMG-050",
+    "ruta_archivo": "data/imagenes/img_050_pry-05.png",
+    "descripcion": "Imagen proyectada con puntos blancos y manchas de color",
+    "etiquetas": [
+      "manchas",
+      "DMD",
+      "manchas",
+      "puntos"
+    ],
+    "tipo_equipo": "proyector",
+    "categoria": "optica",
+    "doc_codigo": "CASO-0088",
+    "origen": "sintetica"
+  }
+]

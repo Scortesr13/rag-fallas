@@ -1,0 +1,13 @@
+pymongo>=4.10,<5
+certifi
+fastapi>=0.115
+uvicorn[standard]
+python-dotenv
+python-multipart
+pillow
+numpy
+sentence-transformers>=3.0
+google-genai
+httpx
+# opcional, solo si usan LLM_PROVIDER=openai:
+# openai

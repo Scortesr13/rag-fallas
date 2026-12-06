@@ -1,0 +1,20 @@
+[
+  {
+    "codigo": "USR-01",
+    "nombre": "Santiago Cortés",
+    "rol": "tecnico",
+    "correo": "santiago.tecnico@demo.local"
+  },
+  {
+    "codigo": "USR-02",
+    "nombre": "Jhonatan Ocampo",
+    "rol": "tecnico",
+    "correo": "jhonatan.tecnico@demo.local"
+  },
+  {
+    "codigo": "USR-03",
+    "nombre": "Coordinación de salas",
+    "rol": "coordinador",
+    "correo": "salas@demo.local"
+  }
+]

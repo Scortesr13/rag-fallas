@@ -1,0 +1,128 @@
+[
+  {
+    "id": "Q01",
+    "pregunta": "¿Qué hago si el portátil se apaga solo después de un rato de uso y el ventilador suena muy fuerte?",
+    "filtros": {
+      "tipo_equipo": "portatil"
+    },
+    "doc_esperado": "MAN-PORTATIL",
+    "terminos_relevancia": [
+      "pasta térmica"
+    ],
+    "respuesta_esperada": "Es sobrecalentamiento: limpiar ventilador y disipador con aire comprimido, cambiar la pasta térmica y verificar temperaturas por debajo de 80 °C."
+  },
+  {
+    "id": "Q02",
+    "pregunta": "La batería del portátil dice conectado pero no se está cargando, ¿qué reviso?",
+    "filtros": {
+      "tipo_equipo": "portatil"
+    },
+    "doc_esperado": "MAN-PORTATIL",
+    "terminos_relevancia": [
+      "cargador",
+      "ACPI"
+    ],
+    "respuesta_esperada": "Probar con un cargador original, generar powercfg /batteryreport, reinstalar el controlador de batería ACPI, actualizar BIOS y cambiar batería o cargador si están dañados."
+  },
+  {
+    "id": "Q03",
+    "pregunta": "Al prender el computador suenan pitidos largos y no sale imagen",
+    "filtros": {
+      "tipo_equipo": "pc_escritorio"
+    },
+    "doc_esperado": "MAN-PC_ESCRITORIO",
+    "terminos_relevancia": [
+      "pitidos",
+      "memoria"
+    ],
+    "respuesta_esperada": "Es un error de memoria RAM: limpiar contactos, reasentar los módulos, probarlos uno por uno y ejecutar MemTest86."
+  },
+  {
+    "id": "Q04",
+    "pregunta": "Windows se reinicia con pantallazo azul MEMORY_MANAGEMENT",
+    "filtros": {
+      "tipo_equipo": "pc_escritorio"
+    },
+    "doc_esperado": "MAN-PC_ESCRITORIO",
+    "terminos_relevancia": [
+      "MEMORY_MANAGEMENT"
+    ],
+    "respuesta_esperada": "Revisar minidumps con BlueScreenView, desactivar XMP, actualizar el controlador de video, ejecutar sfc /scannow y el diagnóstico de memoria."
+  },
+  {
+    "id": "Q05",
+    "pregunta": "La impresora Epson dice que las almohadillas de tinta llegaron al final de su vida útil",
+    "filtros": {
+      "tipo_equipo": "impresora"
+    },
+    "doc_esperado": "MAN-IMPRESORA",
+    "terminos_relevancia": [
+      "almohadillas"
+    ],
+    "respuesta_esperada": "Reemplazar las almohadillas o instalar un depósito externo de tinta residual y reiniciar el contador con la herramienta de servicio."
+  },
+  {
+    "id": "Q06",
+    "pregunta": "Las hojas de la impresora láser salen con el tóner que se borra al pasar el dedo",
+    "filtros": {
+      "tipo_equipo": "impresora"
+    },
+    "doc_esperado": "MAN-IMPRESORA",
+    "terminos_relevancia": [
+      "fusor",
+      "tóner"
+    ],
+    "respuesta_esperada": "Falla del fusor: verificar el tipo de papel, revisar la vida útil del fusor y reemplazarlo dejándolo enfriar antes."
+  },
+  {
+    "id": "Q07",
+    "pregunta": "El router tiene la luz de internet en rojo y ningún equipo navega",
+    "filtros": {
+      "tipo_equipo": "router"
+    },
+    "doc_esperado": "MAN-ROUTER",
+    "terminos_relevancia": [
+      "WAN"
+    ],
+    "respuesta_esperada": "Revisar LEDs y la luz LOS, verificar el cable de fibra o WAN, reiniciar ONT y router y, si persiste, reportar al proveedor."
+  },
+  {
+    "id": "Q08",
+    "pregunta": "Los computadores reciben una dirección 169.254 y no tienen red",
+    "filtros": {
+      "tipo_equipo": "router"
+    },
+    "doc_esperado": "MAN-ROUTER",
+    "terminos_relevancia": [
+      "DHCP",
+      "169.254"
+    ],
+    "respuesta_esperada": "El servidor DHCP no asigna direcciones: verificar que esté habilitado, ampliar el rango, reducir la concesión y renovar con ipconfig."
+  },
+  {
+    "id": "Q09",
+    "pregunta": "El monitor muestra el mensaje Sin señal aunque el PC está encendido",
+    "filtros": {
+      "tipo_equipo": "monitor"
+    },
+    "doc_esperado": "MAN-MONITOR",
+    "terminos_relevancia": [
+      "sin señal",
+      "entrada"
+    ],
+    "respuesta_esperada": "Verificar la entrada seleccionada en el monitor, conectar el cable a la tarjeta gráfica dedicada, probar otro cable y otro equipo."
+  },
+  {
+    "id": "Q10",
+    "pregunta": "El proyector se apaga en plena clase y el indicador de temperatura parpadea",
+    "filtros": {
+      "tipo_equipo": "proyector"
+    },
+    "doc_esperado": "MAN-PROYECTOR",
+    "terminos_relevancia": [
+      "filtro",
+      "temperatura"
+    ],
+    "respuesta_esperada": "Limpiar o cambiar el filtro de aire, liberar las rejillas de ventilación y activar el modo de gran altitud."
+  }
+]

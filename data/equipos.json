@@ -1,0 +1,846 @@
+[
+  {
+    "codigo": "EQ-001",
+    "tipo": "portatil",
+    "marca": "Lenovo",
+    "modelo": "IdeaPad 3 15ITL6",
+    "serial": "SN95822412",
+    "ubicacion": "Sala de sistemas 2",
+    "fecha_compra": "2020-02-21T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "AMD Ryzen 5 5500U",
+      "ram_gb": 16,
+      "almacenamiento": "SSD 256GB",
+      "pantalla_pulgadas": 15.6
+    }
+  },
+  {
+    "codigo": "EQ-002",
+    "tipo": "portatil",
+    "marca": "Lenovo",
+    "modelo": "IdeaPad 3 15ITL6",
+    "serial": "SN39958838",
+    "ubicacion": "Biblioteca",
+    "fecha_compra": "2020-07-28T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "AMD Ryzen 5 5500U",
+      "ram_gb": 8,
+      "almacenamiento": "HDD 1TB",
+      "pantalla_pulgadas": 15.6
+    }
+  },
+  {
+    "codigo": "EQ-003",
+    "tipo": "portatil",
+    "marca": "HP",
+    "modelo": "Pavilion 15-eg",
+    "serial": "SN66629388",
+    "ubicacion": "Sala de sistemas 1",
+    "fecha_compra": "2020-03-02T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "Intel Core i5-1135G7",
+      "ram_gb": 8,
+      "almacenamiento": "SSD 256GB",
+      "pantalla_pulgadas": 15.6
+    }
+  },
+  {
+    "codigo": "EQ-004",
+    "tipo": "portatil",
+    "marca": "HP",
+    "modelo": "Pavilion 15-eg",
+    "serial": "SN77827638",
+    "ubicacion": "Sala de sistemas 1",
+    "fecha_compra": "2023-02-23T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "Intel Core i5-1135G7",
+      "ram_gb": 16,
+      "almacenamiento": "SSD 256GB",
+      "pantalla_pulgadas": 15.6
+    }
+  },
+  {
+    "codigo": "EQ-005",
+    "tipo": "portatil",
+    "marca": "Dell",
+    "modelo": "Inspiron 15 3520",
+    "serial": "SN70291817",
+    "ubicacion": "Oficina de admisiones",
+    "fecha_compra": "2020-01-14T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "Intel Core i5-1135G7",
+      "ram_gb": 16,
+      "almacenamiento": "SSD 512GB",
+      "pantalla_pulgadas": 15.6
+    }
+  },
+  {
+    "codigo": "EQ-006",
+    "tipo": "portatil",
+    "marca": "Dell",
+    "modelo": "Inspiron 15 3520",
+    "serial": "SN47295260",
+    "ubicacion": "Biblioteca",
+    "fecha_compra": "2021-03-16T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "Intel Core i7-1255U",
+      "ram_gb": 8,
+      "almacenamiento": "SSD 256GB",
+      "pantalla_pulgadas": 15.6
+    }
+  },
+  {
+    "codigo": "EQ-007",
+    "tipo": "portatil",
+    "marca": "Asus",
+    "modelo": "VivoBook 15 X1502",
+    "serial": "SN60992979",
+    "ubicacion": "Sala de sistemas 2",
+    "fecha_compra": "2022-01-05T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "Intel Core i7-1255U",
+      "ram_gb": 16,
+      "almacenamiento": "SSD 256GB",
+      "pantalla_pulgadas": 15.6
+    }
+  },
+  {
+    "codigo": "EQ-008",
+    "tipo": "portatil",
+    "marca": "Asus",
+    "modelo": "VivoBook 15 X1502",
+    "serial": "SN71662963",
+    "ubicacion": "Sala de sistemas 2",
+    "fecha_compra": "2022-02-14T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "Intel Core i5-1135G7",
+      "ram_gb": 16,
+      "almacenamiento": "HDD 1TB",
+      "pantalla_pulgadas": 15.6
+    }
+  },
+  {
+    "codigo": "EQ-009",
+    "tipo": "portatil",
+    "marca": "Acer",
+    "modelo": "Aspire 5 A515",
+    "serial": "SN93016315",
+    "ubicacion": "Decanatura",
+    "fecha_compra": "2023-03-28T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "Intel Core i5-1135G7",
+      "ram_gb": 8,
+      "almacenamiento": "SSD 256GB",
+      "pantalla_pulgadas": 15.6
+    }
+  },
+  {
+    "codigo": "EQ-010",
+    "tipo": "portatil",
+    "marca": "Acer",
+    "modelo": "Aspire 5 A515",
+    "serial": "SN98753260",
+    "ubicacion": "Laboratorio de electrónica",
+    "fecha_compra": "2021-08-15T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "Intel Core i5-1135G7",
+      "ram_gb": 8,
+      "almacenamiento": "SSD 256GB",
+      "pantalla_pulgadas": 15.6
+    }
+  },
+  {
+    "codigo": "EQ-011",
+    "tipo": "pc_escritorio",
+    "marca": "Dell",
+    "modelo": "OptiPlex 7090",
+    "serial": "SN61019678",
+    "ubicacion": "Oficina de admisiones",
+    "fecha_compra": "2022-07-17T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "AMD Ryzen 5 5600G",
+      "ram_gb": 16,
+      "fuente_w": 260,
+      "gpu": "GTX 1650"
+    }
+  },
+  {
+    "codigo": "EQ-012",
+    "tipo": "pc_escritorio",
+    "marca": "Dell",
+    "modelo": "OptiPlex 7090",
+    "serial": "SN57683626",
+    "ubicacion": "Laboratorio de electrónica",
+    "fecha_compra": "2023-10-04T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "Intel Core i7-11700",
+      "ram_gb": 32,
+      "fuente_w": 550,
+      "gpu": "RTX 3060"
+    }
+  },
+  {
+    "codigo": "EQ-013",
+    "tipo": "pc_escritorio",
+    "marca": "HP",
+    "modelo": "ProDesk 400 G7",
+    "serial": "SN19583482",
+    "ubicacion": "Biblioteca",
+    "fecha_compra": "2022-12-29T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "AMD Ryzen 5 5600G",
+      "ram_gb": 8,
+      "fuente_w": 260,
+      "gpu": "GTX 1650"
+    }
+  },
+  {
+    "codigo": "EQ-014",
+    "tipo": "pc_escritorio",
+    "marca": "HP",
+    "modelo": "ProDesk 400 G7",
+    "serial": "SN60929647",
+    "ubicacion": "Oficina de admisiones",
+    "fecha_compra": "2023-08-03T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "AMD Ryzen 5 5600G",
+      "ram_gb": 32,
+      "fuente_w": 260,
+      "gpu": "RTX 3060"
+    }
+  },
+  {
+    "codigo": "EQ-015",
+    "tipo": "pc_escritorio",
+    "marca": "Lenovo",
+    "modelo": "ThinkCentre M70s",
+    "serial": "SN53524491",
+    "ubicacion": "Sala de sistemas 1",
+    "fecha_compra": "2021-04-14T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "Intel Core i5-10500",
+      "ram_gb": 16,
+      "fuente_w": 450,
+      "gpu": "GTX 1650"
+    }
+  },
+  {
+    "codigo": "EQ-016",
+    "tipo": "pc_escritorio",
+    "marca": "Lenovo",
+    "modelo": "ThinkCentre M70s",
+    "serial": "SN18883684",
+    "ubicacion": "Laboratorio de electrónica",
+    "fecha_compra": "2023-03-07T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "AMD Ryzen 5 5600G",
+      "ram_gb": 16,
+      "fuente_w": 260,
+      "gpu": "RTX 3060"
+    }
+  },
+  {
+    "codigo": "EQ-017",
+    "tipo": "pc_escritorio",
+    "marca": "Ensamblado",
+    "modelo": "ASUS Prime B550M",
+    "serial": "SN77005685",
+    "ubicacion": "Auditorio",
+    "fecha_compra": "2023-08-09T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "Intel Core i7-11700",
+      "ram_gb": 8,
+      "fuente_w": 450,
+      "gpu": "Integrada"
+    }
+  },
+  {
+    "codigo": "EQ-018",
+    "tipo": "pc_escritorio",
+    "marca": "Ensamblado",
+    "modelo": "ASUS Prime B550M",
+    "serial": "SN43101783",
+    "ubicacion": "Oficina de admisiones",
+    "fecha_compra": "2023-04-12T00:00:00Z",
+    "caracteristicas": {
+      "cpu": "Intel Core i7-11700",
+      "ram_gb": 32,
+      "fuente_w": 450,
+      "gpu": "GTX 1650"
+    }
+  },
+  {
+    "codigo": "EQ-019",
+    "tipo": "impresora",
+    "marca": "Epson",
+    "modelo": "EcoTank L3250",
+    "serial": "SN39436733",
+    "ubicacion": "Biblioteca",
+    "fecha_compra": "2022-11-09T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "inyeccion",
+      "color": true,
+      "conexiones": [
+        "usb",
+        "wifi"
+      ],
+      "ppm": 33
+    }
+  },
+  {
+    "codigo": "EQ-020",
+    "tipo": "impresora",
+    "marca": "Epson",
+    "modelo": "EcoTank L3250",
+    "serial": "SN76238574",
+    "ubicacion": "Sala de sistemas 2",
+    "fecha_compra": "2020-04-06T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "inyeccion",
+      "color": true,
+      "conexiones": [
+        "usb",
+        "wifi"
+      ],
+      "ppm": 33
+    }
+  },
+  {
+    "codigo": "EQ-021",
+    "tipo": "impresora",
+    "marca": "Canon",
+    "modelo": "PIXMA G3110",
+    "serial": "SN24716857",
+    "ubicacion": "Biblioteca",
+    "fecha_compra": "2023-07-09T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "inyeccion",
+      "color": true,
+      "conexiones": [
+        "usb",
+        "wifi"
+      ],
+      "ppm": 33
+    }
+  },
+  {
+    "codigo": "EQ-022",
+    "tipo": "impresora",
+    "marca": "Canon",
+    "modelo": "PIXMA G3110",
+    "serial": "SN31472420",
+    "ubicacion": "Auditorio",
+    "fecha_compra": "2023-05-06T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "inyeccion",
+      "color": true,
+      "conexiones": [
+        "usb",
+        "wifi"
+      ],
+      "ppm": 33
+    }
+  },
+  {
+    "codigo": "EQ-023",
+    "tipo": "impresora",
+    "marca": "HP",
+    "modelo": "LaserJet Pro M404dn",
+    "serial": "SN18526544",
+    "ubicacion": "Auditorio",
+    "fecha_compra": "2022-02-20T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "laser",
+      "color": false,
+      "conexiones": [
+        "usb",
+        "wifi",
+        "ethernet"
+      ],
+      "ppm": 40
+    }
+  },
+  {
+    "codigo": "EQ-024",
+    "tipo": "impresora",
+    "marca": "HP",
+    "modelo": "LaserJet Pro M404dn",
+    "serial": "SN89978790",
+    "ubicacion": "Sala de profesores",
+    "fecha_compra": "2022-12-19T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "laser",
+      "color": false,
+      "conexiones": [
+        "usb",
+        "wifi",
+        "ethernet"
+      ],
+      "ppm": 40
+    }
+  },
+  {
+    "codigo": "EQ-025",
+    "tipo": "impresora",
+    "marca": "Brother",
+    "modelo": "HL-L2350DW",
+    "serial": "SN43744231",
+    "ubicacion": "Sala de sistemas 1",
+    "fecha_compra": "2023-10-25T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "laser",
+      "color": false,
+      "conexiones": [
+        "usb",
+        "wifi",
+        "ethernet"
+      ],
+      "ppm": 40
+    }
+  },
+  {
+    "codigo": "EQ-026",
+    "tipo": "impresora",
+    "marca": "Brother",
+    "modelo": "HL-L2350DW",
+    "serial": "SN25374874",
+    "ubicacion": "Oficina de admisiones",
+    "fecha_compra": "2023-08-05T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "laser",
+      "color": false,
+      "conexiones": [
+        "usb",
+        "wifi",
+        "ethernet"
+      ],
+      "ppm": 40
+    }
+  },
+  {
+    "codigo": "EQ-027",
+    "tipo": "router",
+    "marca": "TP-Link",
+    "modelo": "Archer C6",
+    "serial": "SN55657579",
+    "ubicacion": "Sala de sistemas 2",
+    "fecha_compra": "2021-08-24T00:00:00Z",
+    "caracteristicas": {
+      "bandas": [
+        "2.4GHz",
+        "5GHz"
+      ],
+      "puertos_lan": 4,
+      "estandar": "Wi-Fi 5 (802.11ac)",
+      "tipo_acceso": "cable"
+    }
+  },
+  {
+    "codigo": "EQ-028",
+    "tipo": "router",
+    "marca": "TP-Link",
+    "modelo": "Archer C6",
+    "serial": "SN10435578",
+    "ubicacion": "Oficina de admisiones",
+    "fecha_compra": "2022-10-22T00:00:00Z",
+    "caracteristicas": {
+      "bandas": [
+        "2.4GHz",
+        "5GHz"
+      ],
+      "puertos_lan": 3,
+      "estandar": "Wi-Fi 5 (802.11ac)",
+      "tipo_acceso": "router neutro"
+    }
+  },
+  {
+    "codigo": "EQ-029",
+    "tipo": "router",
+    "marca": "Huawei",
+    "modelo": "HG8145V5",
+    "serial": "SN50056581",
+    "ubicacion": "Laboratorio de electrónica",
+    "fecha_compra": "2020-11-09T00:00:00Z",
+    "caracteristicas": {
+      "bandas": [
+        "2.4GHz",
+        "5GHz"
+      ],
+      "puertos_lan": 4,
+      "estandar": "Wi-Fi 5 (802.11ac)",
+      "tipo_acceso": "router neutro"
+    }
+  },
+  {
+    "codigo": "EQ-030",
+    "tipo": "router",
+    "marca": "Huawei",
+    "modelo": "HG8145V5",
+    "serial": "SN81182864",
+    "ubicacion": "Sala de sistemas 1",
+    "fecha_compra": "2023-05-11T00:00:00Z",
+    "caracteristicas": {
+      "bandas": [
+        "2.4GHz",
+        "5GHz"
+      ],
+      "puertos_lan": 4,
+      "estandar": "Wi-Fi 6 (802.11ax)",
+      "tipo_acceso": "fibra (ONT)"
+    }
+  },
+  {
+    "codigo": "EQ-031",
+    "tipo": "router",
+    "marca": "MikroTik",
+    "modelo": "hAP ac2",
+    "serial": "SN25014631",
+    "ubicacion": "Decanatura",
+    "fecha_compra": "2021-09-21T00:00:00Z",
+    "caracteristicas": {
+      "bandas": [
+        "2.4GHz",
+        "5GHz"
+      ],
+      "puertos_lan": 3,
+      "estandar": "Wi-Fi 5 (802.11ac)",
+      "tipo_acceso": "fibra (ONT)"
+    }
+  },
+  {
+    "codigo": "EQ-032",
+    "tipo": "router",
+    "marca": "MikroTik",
+    "modelo": "hAP ac2",
+    "serial": "SN86149359",
+    "ubicacion": "Sala de sistemas 2",
+    "fecha_compra": "2020-06-24T00:00:00Z",
+    "caracteristicas": {
+      "bandas": [
+        "2.4GHz",
+        "5GHz"
+      ],
+      "puertos_lan": 4,
+      "estandar": "Wi-Fi 5 (802.11ac)",
+      "tipo_acceso": "router neutro"
+    }
+  },
+  {
+    "codigo": "EQ-033",
+    "tipo": "router",
+    "marca": "ZTE",
+    "modelo": "F670L",
+    "serial": "SN26879290",
+    "ubicacion": "Biblioteca",
+    "fecha_compra": "2023-09-13T00:00:00Z",
+    "caracteristicas": {
+      "bandas": [
+        "2.4GHz",
+        "5GHz"
+      ],
+      "puertos_lan": 4,
+      "estandar": "Wi-Fi 5 (802.11ac)",
+      "tipo_acceso": "cable"
+    }
+  },
+  {
+    "codigo": "EQ-034",
+    "tipo": "router",
+    "marca": "ZTE",
+    "modelo": "F670L",
+    "serial": "SN80823176",
+    "ubicacion": "Auditorio",
+    "fecha_compra": "2021-03-09T00:00:00Z",
+    "caracteristicas": {
+      "bandas": [
+        "2.4GHz",
+        "5GHz"
+      ],
+      "puertos_lan": 3,
+      "estandar": "Wi-Fi 6 (802.11ax)",
+      "tipo_acceso": "cable"
+    }
+  },
+  {
+    "codigo": "EQ-035",
+    "tipo": "monitor",
+    "marca": "Samsung",
+    "modelo": "S24R350",
+    "serial": "SN97225156",
+    "ubicacion": "Decanatura",
+    "fecha_compra": "2022-06-16T00:00:00Z",
+    "caracteristicas": {
+      "tamano_pulgadas": 27,
+      "panel": "VA",
+      "resolucion_nativa": "1920x1080",
+      "entradas": [
+        "HDMI",
+        "VGA"
+      ]
+    }
+  },
+  {
+    "codigo": "EQ-036",
+    "tipo": "monitor",
+    "marca": "Samsung",
+    "modelo": "S24R350",
+    "serial": "SN43273328",
+    "ubicacion": "Laboratorio de electrónica",
+    "fecha_compra": "2020-05-11T00:00:00Z",
+    "caracteristicas": {
+      "tamano_pulgadas": 24,
+      "panel": "IPS",
+      "resolucion_nativa": "1920x1080",
+      "entradas": [
+        "HDMI",
+        "VGA"
+      ]
+    }
+  },
+  {
+    "codigo": "EQ-037",
+    "tipo": "monitor",
+    "marca": "LG",
+    "modelo": "24MK430H",
+    "serial": "SN88979095",
+    "ubicacion": "Laboratorio de electrónica",
+    "fecha_compra": "2020-01-15T00:00:00Z",
+    "caracteristicas": {
+      "tamano_pulgadas": 23.8,
+      "panel": "IPS",
+      "resolucion_nativa": "1920x1080",
+      "entradas": [
+        "HDMI",
+        "VGA"
+      ]
+    }
+  },
+  {
+    "codigo": "EQ-038",
+    "tipo": "monitor",
+    "marca": "LG",
+    "modelo": "24MK430H",
+    "serial": "SN19046318",
+    "ubicacion": "Sala de sistemas 1",
+    "fecha_compra": "2021-11-07T00:00:00Z",
+    "caracteristicas": {
+      "tamano_pulgadas": 23.8,
+      "panel": "IPS",
+      "resolucion_nativa": "1920x1080",
+      "entradas": [
+        "HDMI",
+        "DisplayPort",
+        "VGA"
+      ]
+    }
+  },
+  {
+    "codigo": "EQ-039",
+    "tipo": "monitor",
+    "marca": "Dell",
+    "modelo": "P2419H",
+    "serial": "SN99788677",
+    "ubicacion": "Sala de profesores",
+    "fecha_compra": "2021-03-14T00:00:00Z",
+    "caracteristicas": {
+      "tamano_pulgadas": 27,
+      "panel": "IPS",
+      "resolucion_nativa": "1920x1080",
+      "entradas": [
+        "HDMI",
+        "DisplayPort",
+        "VGA"
+      ]
+    }
+  },
+  {
+    "codigo": "EQ-040",
+    "tipo": "monitor",
+    "marca": "Dell",
+    "modelo": "P2419H",
+    "serial": "SN42614537",
+    "ubicacion": "Sala de profesores",
+    "fecha_compra": "2022-04-13T00:00:00Z",
+    "caracteristicas": {
+      "tamano_pulgadas": 23.8,
+      "panel": "IPS",
+      "resolucion_nativa": "1920x1080",
+      "entradas": [
+        "HDMI",
+        "VGA"
+      ]
+    }
+  },
+  {
+    "codigo": "EQ-041",
+    "tipo": "monitor",
+    "marca": "AOC",
+    "modelo": "24B1XH",
+    "serial": "SN98447167",
+    "ubicacion": "Auditorio",
+    "fecha_compra": "2021-12-26T00:00:00Z",
+    "caracteristicas": {
+      "tamano_pulgadas": 24,
+      "panel": "VA",
+      "resolucion_nativa": "1920x1080",
+      "entradas": [
+        "HDMI",
+        "DisplayPort",
+        "VGA"
+      ]
+    }
+  },
+  {
+    "codigo": "EQ-042",
+    "tipo": "monitor",
+    "marca": "AOC",
+    "modelo": "24B1XH",
+    "serial": "SN17270733",
+    "ubicacion": "Sala de sistemas 2",
+    "fecha_compra": "2020-05-04T00:00:00Z",
+    "caracteristicas": {
+      "tamano_pulgadas": 24,
+      "panel": "VA",
+      "resolucion_nativa": "1920x1080",
+      "entradas": [
+        "HDMI",
+        "VGA"
+      ]
+    }
+  },
+  {
+    "codigo": "EQ-043",
+    "tipo": "proyector",
+    "marca": "Epson",
+    "modelo": "PowerLite X49",
+    "serial": "SN43374088",
+    "ubicacion": "Laboratorio de electrónica",
+    "fecha_compra": "2021-01-24T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "3LCD",
+      "lumenes": 4000,
+      "resolucion": "WXGA 1280x800",
+      "vida_lampara_h": 6000
+    }
+  },
+  {
+    "codigo": "EQ-044",
+    "tipo": "proyector",
+    "marca": "Epson",
+    "modelo": "PowerLite X49",
+    "serial": "SN66623995",
+    "ubicacion": "Biblioteca",
+    "fecha_compra": "2021-07-24T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "3LCD",
+      "lumenes": 3600,
+      "resolucion": "XGA 1024x768",
+      "vida_lampara_h": 6000
+    }
+  },
+  {
+    "codigo": "EQ-045",
+    "tipo": "proyector",
+    "marca": "Epson",
+    "modelo": "PowerLite X49",
+    "serial": "SN69476001",
+    "ubicacion": "Sala de sistemas 2",
+    "fecha_compra": "2020-04-13T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "3LCD",
+      "lumenes": 4000,
+      "resolucion": "XGA 1024x768",
+      "vida_lampara_h": 6000
+    }
+  },
+  {
+    "codigo": "EQ-046",
+    "tipo": "proyector",
+    "marca": "BenQ",
+    "modelo": "MS560",
+    "serial": "SN41726318",
+    "ubicacion": "Biblioteca",
+    "fecha_compra": "2022-04-12T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "DLP",
+      "lumenes": 3600,
+      "resolucion": "WXGA 1280x800",
+      "vida_lampara_h": 6000
+    }
+  },
+  {
+    "codigo": "EQ-047",
+    "tipo": "proyector",
+    "marca": "BenQ",
+    "modelo": "MS560",
+    "serial": "SN63826716",
+    "ubicacion": "Sala de sistemas 1",
+    "fecha_compra": "2020-12-03T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "DLP",
+      "lumenes": 3600,
+      "resolucion": "XGA 1024x768",
+      "vida_lampara_h": 10000
+    }
+  },
+  {
+    "codigo": "EQ-048",
+    "tipo": "proyector",
+    "marca": "BenQ",
+    "modelo": "MS560",
+    "serial": "SN45594951",
+    "ubicacion": "Sala de profesores",
+    "fecha_compra": "2021-08-07T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "DLP",
+      "lumenes": 3600,
+      "resolucion": "WXGA 1280x800",
+      "vida_lampara_h": 6000
+    }
+  },
+  {
+    "codigo": "EQ-049",
+    "tipo": "proyector",
+    "marca": "ViewSonic",
+    "modelo": "PA503S",
+    "serial": "SN35487660",
+    "ubicacion": "Oficina de admisiones",
+    "fecha_compra": "2021-03-21T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "DLP",
+      "lumenes": 3300,
+      "resolucion": "XGA 1024x768",
+      "vida_lampara_h": 10000
+    }
+  },
+  {
+    "codigo": "EQ-050",
+    "tipo": "proyector",
+    "marca": "ViewSonic",
+    "modelo": "PA503S",
+    "serial": "SN17672593",
+    "ubicacion": "Sala de sistemas 1",
+    "fecha_compra": "2023-04-11T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "DLP",
+      "lumenes": 3600,
+      "resolucion": "XGA 1024x768",
+      "vida_lampara_h": 6000
+    }
+  },
+  {
+    "codigo": "EQ-051",
+    "tipo": "proyector",
+    "marca": "ViewSonic",
+    "modelo": "PA503S",
+    "serial": "SN78159587",
+    "ubicacion": "Sala de sistemas 2",
+    "fecha_compra": "2021-01-15T00:00:00Z",
+    "caracteristicas": {
+      "tecnologia": "DLP",
+      "lumenes": 3300,
+      "resolucion": "XGA 1024x768",
+      "vida_lampara_h": 6000
+    }
+  }
+]

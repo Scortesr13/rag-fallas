@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnóstico inteligente de fallas técnicas</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1c2430; --muted:#5d6b7a; --line:#dde3ea; --accent:#0b6e4f; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:20px 28px; border-bottom:1px solid var(--line); background:var(--card); }
+  header h1 { margin:0; font-size:20px; } header p { margin:4px 0 0; color:var(--muted); }
+  main { max-width:1100px; margin:0 auto; padding:20px 28px 60px; }
+  nav button { border:1px solid var(--line); background:var(--card); padding:8px 14px; border-radius:8px; cursor:pointer; margin-right:6px; font:inherit; }
+  nav button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  section { display:none; margin-top:18px; } section.on { display:block; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; margin-bottom:14px; }
+  textarea, input, select { font:inherit; padding:8px 10px; border:1px solid var(--line); border-radius:8px; }
+  textarea { width:100%; min-height:70px; }
+  .fila { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-top:10px; }
+  .btn { background:var(--accent); color:#fff; border:0; padding:9px 16px; border-radius:8px; cursor:pointer; font:inherit; }
+  .res { border-top:1px solid var(--line); padding:10px 0; }
+  .meta { color:var(--muted); font-size:13px; }
+  .score { font-variant-numeric: tabular-nums; color:var(--accent); font-weight:600; }
+  pre { white-space:pre-wrap; font:inherit; margin:0; }
+  .imgs { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:12px; }
+  .imgs figure { margin:0; background:var(--card); border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  .imgs img { width:100%; display:block; } .imgs figcaption { padding:6px 8px; font-size:13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Diagnóstico inteligente de fallas técnicas</h1>
+  <p>RAG sobre MongoDB Atlas Vector Search · <a href="/docs">documentación de la API</a></p>
+</header>
+<main>
+  <nav>
+    <button data-s="rag" class="on">Diagnóstico (RAG)</button>
+    <button data-s="buscar">Búsqueda</button>
+    <button data-s="imagenes">Imágenes</button>
+    <button data-s="historial">Historial</button>
+  </nav>
+
+  <section id="rag" class="on">
+    <div class="panel">
+      <textarea id="ragQ">El portátil se apaga solo después de un rato y el ventilador suena muy fuerte</textarea>
+      <div class="fila">
+        <select id="ragTipo"></select>
+        <select id="ragEstr"></select>
+        <button class="btn" onclick="hacerRag()">Diagnosticar</button>
+      </div>
+    </div>
+    <div id="ragOut"></div>
+  </section>
+
+  <section id="buscar">
+    <div class="panel">
+      <input id="bQ" style="width:100%" value="pantallazo azul MEMORY_MANAGEMENT">
+      <div class="fila">
+        <select id="bModo"><option>vectorial</option><option>texto</option><option>hibrida</option></select>
+        <select id="bTipo"></select>
+        <select id="bEstr"></select>
+        <select id="bDoc"><option value="">todos los documentos</option><option>caso_tecnico</option><option>manual</option><option>ficha_solucion</option></select>
+        <input id="bMarca" placeholder="marca (opcional)" size="14">
+        <button class="btn" onclick="buscar()">Buscar</button>
+      </div>
+    </div>
+    <div id="bOut" class="panel"></div>
+  </section>
+
+  <section id="imagenes">
+    <div class="panel">
+      <div class="fila" style="margin-top:0">
+        <input id="iQ" style="flex:1" value="router con la luz de internet en rojo">
+        <button class="btn" onclick="imgTexto()">Buscar por descripción</button>
+      </div>
+      <div class="fila">
+        <input type="file" id="iFile" accept="image/*">
+        <button class="btn" onclick="imgArchivo()">Buscar por fotografía</button>
+      </div>
+    </div>
+    <div id="iOut" class="imgs"></div>
+  </section>
+
+  <section id="historial">
+    <div class="panel">
+      <div class="fila" style="margin-top:0">
+        <select id="hU"><option>USR-01</option><option>USR-02</option><option>USR-03</option></select>
+        <button class="btn" onclick="historial()">Ver historial</button>
+      </div>
+    </div>
+    <div id="hOut" class="panel"></div>
+  </section>
+</main>
+<script>
+const TIPOS = ["", "portatil", "pc_escritorio", "impresora", "router", "monitor", "proyector"];
+const ESTR = ["sentence-aware", "fixed-size", "semantic"];
+const opts = (el, xs, vacio) => el.innerHTML = xs.map(x => `<option value="${x}">${x || vacio}</option>`).join("");
+opts(ragTipo, TIPOS, "cualquier equipo"); opts(bTipo, TIPOS, "cualquier equipo");
+opts(ragEstr, ESTR); opts(bEstr, ESTR);
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav button, section").forEach(x => x.classList.remove("on"));
+  b.classList.add("on"); document.getElementById(b.dataset.s).classList.add("on");
+});
+const esc = s => String(s ?? "").replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+async function post(url, body) {
+  const r = await fetch(url, {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)});
+  if (!r.ok) throw new Error(await r.text()); return r.json();
+}
+const filtros = (tipo, extra={}) => { const f = {...extra}; if (tipo) f.tipo_equipo = tipo; return Object.keys(f).length ? f : null; };
+const fila = r => `<div class="res"><span class="score">${r.score.toFixed(3)}</span>
+  <b>${esc(r.documento.codigo)}</b> — ${esc(r.documento.titulo)}
+  <div class="meta">${esc(r.documento.tipo_documento)} · ${esc(r.documento.metadatos.tipo_equipo)} · ${esc(r.documento.metadatos.marca)} ${r.estrategia_chunking ? "· chunk " + r.chunk_index + " (" + r.estrategia_chunking + ")" : ""}</div>
+  <div>${esc(r.chunk_texto).slice(0, 420)}…</div></div>`;
+const figura = i => `<figure><img src="/${i.ruta_archivo}"><figcaption>${i.score ? '<span class="score">' + i.score.toFixed(3) + '</span> ' : ''}${esc(i.descripcion)}<br><span class="meta">${esc(i.documento?.codigo || "")}</span></figcaption></figure>`;
+
+async function hacerRag() {
+  ragOut.innerHTML = '<div class="panel">Recuperando casos y generando el diagnóstico…</div>';
+  try {
+    const r = await post("/rag", {pregunta: ragQ.value, estrategia: ragEstr.value, filtros: filtros(ragTipo.value)});
+    ragOut.innerHTML = `<div class="panel"><pre>${esc(r.respuesta)}</pre><p class="meta">Modelo: ${esc(r.modelo_llm)} · estrategia ${esc(r.estrategia_chunking)} · ${r.latencia_ms} ms</p></div>
+      ${r.imagenes.length ? '<div class="imgs" style="margin-bottom:14px">' + r.imagenes.map(figura).join("") + '</div>' : ''}
+      <div class="panel"><b>Fuentes recuperadas</b>${r.fuentes.map((f, i) => fila(f).replace('<span class="score">', `[${i+1}] <span class="score">`)).join("")}</div>`;
+  } catch (e) { ragOut.innerHTML = `<div class="panel">Error: ${esc(e.message)}</div>`; }
+}
+async function buscar() {
+  bOut.textContent = "Buscando…";
+  const extra = {}; if (bDoc.value) extra.tipo_documento = bDoc.value; if (bMarca.value) extra.marca = bMarca.value;
+  try {
+    const r = await post("/search", {query: bQ.value, modo: bModo.value, estrategia: bEstr.value, filtros: filtros(bTipo.value, extra)});
+    bOut.innerHTML = r.resultados.length ? r.resultados.map(fila).join("") : "Sin resultados";
+  } catch (e) { bOut.textContent = "Error: " + e.message; }
+}
+async function imgTexto() {
+  iOut.textContent = "Buscando…";
+  try { const r = await post("/search/images", {texto: iQ.value, k: 8}); iOut.innerHTML = r.resultados.map(figura).join(""); }
+  catch (e) { iOut.textContent = "Error: " + e.message; }
+}
+async function imgArchivo() {
+  if (!iFile.files[0]) return;
+  const fd = new FormData(); fd.append("archivo", iFile.files[0]); fd.append("k", 8);
+  iOut.textContent = "Buscando…";
+  const r = await fetch("/search/images/upload", {method:"POST", body:fd});
+  const j = await r.json(); iOut.innerHTML = r.ok ? j.resultados.map(figura).join("") : "Error: " + esc(JSON.stringify(j));
+}
+async function historial() {
+  const r = await fetch(`/users/${hU.value}/history`); const j = await r.json();
+  hOut.innerHTML = `<b>${esc(j.nombre)}</b> (${esc(j.rol)}) — ${j.historial_consultas.length} consultas guardadas (máximo 20)` +
+    j.historial_consultas.map(h => `<div class="res">${esc(h.texto)}<div class="meta">${esc(h.fecha)}</div></div>`).join("");
+}
+</script>
+</body>
+</html>
